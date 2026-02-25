@@ -1,4 +1,4 @@
-# Bihar-Rainfall-Temperature-Analysis-and-Forecasting Using R and Python ( ARIMA and Prophet Models)
+# Bihar-Rainfall-Temperature-Analysis-and-Forecasting-Using-R-and-Python ( ARIMA and Prophet Models)
 
 Bihar Rainfall–Temperature Analysis and Forecasting using R Programming & Python (Time Series with ARIMA & Prophet Models)
 
